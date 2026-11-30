@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sri Mulyani — Virtual Assistant, Project Support and Data Entry based in Jakarta, Indonesia.">
+<meta property="og:title" content="Sri Mulyani — Virtual Assistant & Project Support">
+<meta property="og:description" content="Reports, data entry, meeting support and project tracking. Jakarta, GMT+7.">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Sri Mulyani — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one calm column; a two-column header card, then sections with a left label rail on desktop that stacks on phones. */
+:root {
+  --bg: #F6F8F8;
+  --surface: #FFFFFF;
+  --fg: #16232A;
+  --muted: #5A6B72;
+  --line: #DCE4E6;
+  --accent: #1D6B75;
+  --accent-soft: #E3F0F1;
+  --todo-bg: #FFF3D6;
+  --todo-fg: #7A5300;
+  --font-display: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F1619; --surface: #162126; --fg: #E6EEF0; --muted: #98AAB0; --line: #26353B;
+    --accent: #6CC3CC; --accent-soft: #1A3338; --todo-bg: #3A2E12; --todo-fg: #F2CF7E;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F1619; --surface: #162126; --fg: #E6EEF0; --muted: #98AAB0; --line: #26353B;
+  --accent: #6CC3CC; --accent-soft: #1A3338; --todo-bg: #3A2E12; --todo-fg: #F2CF7E;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.wrap {
+  max-width: 54rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem 4rem;
+  display: grid;
+  gap: 1.25rem;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.todo {
+  background: var(--todo-bg);
+  color: var(--todo-fg);
+  border-radius: 4px;
+  padding: 0 .35em;
+  font-family: var(--font-mono);
+  font-size: .85em;
+  white-space: nowrap;
+}
+
+/* Header card */
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem 1.75rem;
+  align-items: center;
+}
+.avatar {
+  width: 6.5rem; height: 6.5rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: grid; place-items: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2rem;
+  letter-spacing: .02em;
+}
+.hero-text { min-width: 0; display: grid; gap: .5rem; }
+.hero h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; }
+.role { font-size: 1.1rem; font-weight: 600; color: var(--accent); font-family: var(--font-display); }
+.meta { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; color: var(--muted); font-size: .92rem; }
+.meta span { display: inline-flex; align-items: center; gap: .4rem; }
+.dot { width: .5rem; height: .5rem; border-radius: 50%; background: #2E9E6A; display: inline-block; }
+
+.contact {
+  grid-column: 1 / -1;
+  display: flex; flex-wrap: wrap; gap: .6rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+}
+.chip-btn, .chip-link {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font: 500 .9rem var(--font-body);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  padding: .5rem .85rem;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  min-width: 0;
+}
+.chip-btn:hover, .chip-link:hover { border-color: var(--accent); }
+.chip-btn .addr { user-select: all; overflow-wrap: anywhere; }
+.chip-btn .act { font-family: var(--font-mono); font-size: .75rem; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.chip-link.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+
+/* Sections */
+section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.75rem 2rem;
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 1rem 2rem;
+}
+section > h2 {
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--muted);
+  padding-top: .3rem;
+}
+.body { min-width: 0; display: grid; gap: 1rem; }
+.lead { font-size: 1.05rem; max-width: 62ch; }
+
+.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.svc h3 { font-size: 1rem; font-weight: 700; margin-bottom: .2rem; }
+.svc p { color: var(--muted); font-size: .93rem; }
+
+.job { display: grid; gap: .6rem; }
+.job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; align-items: baseline; }
+.job h3 { font-size: 1.1rem; font-weight: 700; }
+.when { font-family: var(--font-mono); font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.org { color: var(--muted); font-size: .95rem; }
+.job ul { margin: .25rem 0 0; padding-left: 1.1rem; display: grid; gap: .4rem; }
+.job li { padding-left: .2rem; }
+.job li::marker { color: var(--accent); }
+
+.tools { display: grid; gap: .9rem; }
+.tool-row { display: grid; grid-template-columns: 9rem 1fr; gap: .5rem 1rem; align-items: start; }
+.tool-row .k { font-size: .88rem; font-weight: 600; color: var(--muted); padding-top: .2rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tag { background: var(--accent-soft); color: var(--fg); font-size: .85rem; padding: .2rem .6rem; border-radius: 6px; }
+
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.fact .k { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.fact .v { font-weight: 600; margin-top: .15rem; }
+
+footer { text-align: center; color: var(--muted); font-size: .82rem; padding-top: .5rem; }
+
+#toast {
+  position: fixed; left: 50%; transform: translateX(-50%);
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  background: var(--fg); color: var(--bg);
+  padding: .55rem 1rem; border-radius: 8px; font-size: .9rem;
+}
+
+@media (max-width: 680px) {
+  .hero { grid-template-columns: 1fr; padding: 1.5rem; }
+  .avatar { width: 4.5rem; height: 4.5rem; font-size: 1.5rem; }
+  section { grid-template-columns: 1fr; padding: 1.5rem; gap: .75rem; }
+  .services { grid-template-columns: 1fr; }
+  .tool-row { grid-template-columns: 1fr; gap: .35rem; }
+  .facts { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+  <header class="hero">
+    <!-- Replace this monogram with <img src="photo.jpg" alt="Sri Mulyani"> when a photo is ready -->
+    <div class="avatar" aria-hidden="true">SM</div>
+    <div class="hero-text">
+      <h1>Sri Mulyani</h1>
+      <p class="role">Virtual Assistant · Project Support · Data Entry</p>
+      <div class="meta">
+        <span>Jakarta, Indonesia · GMT+7</span>
+        <span><i class="dot" aria-hidden="true"></i>Available 15 hrs/week, remote</span>
+      </div>
+    </div>
+    <div class="contact">
+      <button class="chip-btn" id="copy-email" type="button" data-email="srimulyani270298@gmail.com">
+        <span class="addr">srimulyani270298@gmail.com</span>
+        <span class="act">Copy</span>
+      </button>
+      <a class="chip-link primary" href="https://www.linkedin.com/in/mulyanisri01" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <div class="body">
+      <p class="lead">I keep projects organized so the people leading them can focus on decisions. Since 2022 I have supported an IT implementation project at a public utility company. I turn scattered emails, meeting notes and vendor updates into clear weekly reports, tidy trackers and well-written letters, on time every week.</p>
+      <p>With a background in Informatics Engineering, I am comfortable with spreadsheets and shared drives, and I learn new tools quickly. I work carefully with confidential documents.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>How I can help</h2>
+    <div class="body services">
+      <div class="svc">
+        <h3>Reports &amp; documents</h3>
+        <p>Weekly and monthly progress reports, formal letters, memos and presentation decks in your format.</p>
+      </div>
+      <div class="svc">
+        <h3>Data entry &amp; spreadsheets</h3>
+        <p>Accurate data entry, cleaning and formatting of large spreadsheets, trackers and simple summaries.</p>
+      </div>
+      <div class="svc">
+        <h3>Meetings &amp; calendar</h3>
+        <p>Scheduling, invitations, agendas and minutes of meeting with clear action items and owners.</p>
+      </div>
+      <div class="svc">
+        <h3>Project tracking</h3>
+        <p>Risk and issue logs, task follow-ups with vendors or team members, and document filing that people can actually find.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="body">
+      <article class="job">
+        <div class="job-head">
+          <h3>Project Support</h3>
+          <span class="when">2022 – Present</span>
+        </div>
+        <p class="org">Regional public utility company, Jakarta · IT billing system implementation project</p>
+        <ul>
+          <li>Compile the weekly project progress report for senior management from meeting notes, emails, letters and vendor updates.</li>
+          <li>Prepare monthly and quarterly reports and keep a consistent report format and file naming across the project.</li>
+          <li>Maintain the project risk register: log new risks, update status and follow up on mitigation actions.</li>
+          <li>Support the annual budget plan by preparing CAPEX and OPEX input sheets and supporting documents.</li>
+          <li>Draft official letters, meeting invitations and minutes of meeting for internal teams and external vendors.</li>
+          <li>Follow up with the IT vendor and consultants on schedules for user acceptance testing and end-to-end testing.</li>
+          <li>Organize project files in SharePoint and OneDrive so the team can find the latest version quickly.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tools</h2>
+    <div class="body tools">
+      <div class="tool-row">
+        <span class="k">Office</span>
+        <div class="tags"><span class="tag">Microsoft Word</span><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span><span class="tag">Outlook</span></div>
+      </div>
+      <div class="tool-row">
+        <span class="k">Collaboration</span>
+        <div class="tags"><span class="tag">SharePoint</span><span class="tag">OneDrive</span><span class="tag">Microsoft Teams</span></div>
+      </div>
+      <div class="tool-row">
+        <span class="k">Google &amp; planning</span>
+        <div class="tags"><span class="tag">Google Workspace</span><span class="tag">Trello</span></div>
+      </div>
+      <div class="tool-row">
+        <span class="k">New tools</span>
+        <p>Quick to learn new apps and the way your team already works.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="body">
+      <div class="job">
+        <div class="job-head">
+          <h3>Bachelor's Degree in Informatics Engineering</h3>
+          <span class="when">Graduated 2021</span>
+        </div>
+        <p class="org">Bina Nusantara University (BINUS), Jakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Working details</h2>
+    <div class="body facts">
+      <div class="fact"><div class="k">Availability</div><div class="v">15 hours per week</div></div>
+      <div class="fact"><div class="k">Time zone</div><div class="v">GMT+7 (Jakarta)</div></div>
+      <div class="fact"><div class="k">Languages</div><div class="v">Indonesian (native), English (basic)</div></div>
+    </div>
+  </section>
+
+  <footer>Sri Mulyani · Jakarta, Indonesia</footer>
+</main>
+
+<div id="toast" role="status" hidden></div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-email');
+  var toast = document.getElementById('toast');
+  var timer;
+  function show(msg) {
+    toast.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.hidden = true; }, 2200);
+  }
+  function selectText() {
+    var r = document.createRange();
+    r.selectNodeContents(btn.querySelector('.addr'));
+    var s = window.getSelection();
+    s.removeAllRanges(); s.addRange(r);
+  }
+  btn.addEventListener('click', function () {
+    var email = btn.getAttribute('data-email');
+    try {
+      navigator.clipboard.writeText(email).then(
+        function () { show('Email address copied'); },
+        function () { selectText(); show('Email selected. Press Ctrl/Cmd + C to copy'); }
+      );
+    } catch (e) { selectText(); show('Email selected. Press Ctrl/Cmd + C to copy'); }
+  });
+})();
+</script>
+</body>
+</html>
